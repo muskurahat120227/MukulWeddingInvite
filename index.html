@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f8efe6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=Caveat:wght@500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi&family=Italiana&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=Caveat:wght@500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi&family=Italiana&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   :root {
     --paper: #f8efe6;
@@ -91,13 +91,14 @@
   .hero .eyebrow { font-size: 12px; letter-spacing: .5em; }
   .hero .eyebrow b { font-weight: 500; }
   .names { font: 400 54px/1.1 var(--script); color: var(--rose); margin-top: 10px; white-space: nowrap; }
+  .names .sx, .inv-name .sx { font-family: 'Great Vibes', var(--script); font-size: .8em; position: relative; top: -.05em; }
   .names .amp { display: inline-block; font: italic 400 34px var(--serif); margin: 0 6px; transform: translateY(-6px); }
   .hero .fwo { font: italic 300 18px var(--serif); color: var(--muted); margin-top: 4px; }
   .arch { position: relative; width: 290px; height: 380px; margin: 26px auto 0; }
   .arch::before { content: ""; position: absolute; inset: -9px; border: 1px solid rgba(184,144,74,.7); border-radius: 160px 160px 10px 10px; }
   .arch .ph { position: absolute; inset: 0; border-radius: 150px 150px 6px 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(90,60,40,.22); }
-  .arch .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 56% 50%; display: block; animation: kb 24s ease-in-out infinite alternate; }
-  .arch .ph img { transform-origin: 56% 50%; }
+  .arch .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block; animation: kb 24s ease-in-out infinite alternate; }
+  .arch .ph img { transform-origin: 50% 60%; }
   @keyframes kb { from { transform: scale(1); } to { transform: scale(1.04); } }
   .arch .sparkle { position: absolute; top: -26px; left: 50%; width: 30px; height: 30px; margin-left: -15px; }
 
@@ -374,7 +375,7 @@
       <circle cx="32" cy="32" r="8" fill="url(#rb)"/>
     </svg>
     <div class="gate-text">
-      <p class="names">Mukul<em class="foil">&amp;</em>Shruti</p>
+      <p class="names">Mukul<em class="foil">&amp;</em><span class="sx">S</span>hruti</p>
       <small>SOMETHING BEAUTIFUL IS ON ITS WAY</small>
       <span class="tap">TAP TO OPEN</span>
     </div>
@@ -404,11 +405,11 @@
   <section class="hero wash" id="hero">
     <div class="frame"></div>
     <p class="eyebrow reveal"><b class="foil">SAVE THE DATE</b></p>
-    <h1 class="names reveal">Mukul<span class="amp foil">&amp;</span>Shruti</h1>
+    <h1 class="names reveal">Mukul<span class="amp foil">&amp;</span><span class="sx">S</span>hruti</h1>
     <p class="fwo reveal">are getting married</p>
     <div class="arch reveal">
       <svg class="sparkle"><use href="#sparkle"/></svg>
-      <div class="ph"><img src="assets/hero-main.jpg" alt="Mukul and Shruti in Seattle"></div>
+      <div class="ph"><img src="assets/hero-main.jpg" alt="Mukul and Shruti holding hands before a glowing moon"></div>
     </div>
     <div class="medal reveal" id="mist">
       <div class="under"><small>FRIDAY</small><b class="foil">12<sup>th</sup> February, 2027</b></div>
@@ -433,7 +434,7 @@
       <p class="inv-txt">invite you to grace the wedding<br>of their beloved son</p>
       <h2 class="inv-name">Mukul</h2>
       <p class="inv-with">with</p>
-      <h2 class="inv-name">Shruti</h2>
+      <h2 class="inv-name"><span class="sx">S</span>hruti</h2>
       <p class="role">DAUGHTER OF</p>
       <p class="nm">Mrs. Prabha <i>&amp;</i> Mr. Rajesh Gupta</p>
       <svg class="flourish"><use href="#flourish"/></svg>
