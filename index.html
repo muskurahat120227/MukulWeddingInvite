@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mukul &amp; Shruti · 8 to 12 February 2027</title>
+<meta name="description" content="Mukul Verma & Shruti Gupta, 8 to 12 February 2027. Patiala and Royal Pepper Hotels and Resorts.">
+<meta name="theme-color" content="#f8efe6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=Caveat:wght@500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi&family=Italiana&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f8efe6;
+    --paper-2: #f4e6dc;
+    --blush: #f2c6cf;
+    --rose: #b9566f;
+    --rose-dark: #8f3f57;
+    --sage: #a8b795;
+    --sage-dark: #5f7352;
+    --gold: #b8904a;
+    --night: #1e2a40;
+    --ink: #4d3b3b;
+    --muted: #8a7570;
+    --foil: linear-gradient(105deg, #8a6428 0%, #b98f45 22%, #dcb672 38%, #a97f3a 55%, #cfa960 74%, #8a6428 100%);
+    --foil-bright: linear-gradient(105deg, #9c7433 0%, #e9c983 22%, #fff1c9 34%, #c79a4e 48%, #f2d79b 66%, #a57b37 84%, #e3c07c 100%);
+    --serif: "Cormorant Garamond", Didot, Georgia, serif;
+    --script: "Pinyon Script", cursive;
+    --hand: "Caveat", cursive;
+    --sans: Jost, -apple-system, system-ui, sans-serif;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .25 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--serif); color: var(--ink); min-height: 100vh; -webkit-font-smoothing: antialiased; background: #e9dccf var(--grain); }
+  body.locked { overflow: hidden; }
+  .app { position: relative; max-width: 460px; margin: 0 auto; background: var(--paper) var(--grain); min-height: 100vh; overflow: hidden;
+    box-shadow: 0 0 0 1px rgba(184,144,74,.18), 0 0 80px rgba(90,60,40,.18); }
+  section { position: relative; padding: 64px 26px; text-align: center; isolation: isolate; }
+  /* soft watercolour washes behind each section */
+  .wash::before, .wash::after { content: ""; position: absolute; z-index: -1; border-radius: 50%; filter: blur(6px); pointer-events: none; }
+  .wash::before { width: 300px; height: 260px; left: -120px; top: -40px; background: radial-gradient(closest-side, rgba(242,198,207,.55), rgba(242,198,207,0)); }
+  .wash::after { width: 280px; height: 260px; right: -120px; bottom: -30px; background: radial-gradient(closest-side, rgba(168,183,149,.38), rgba(168,183,149,0)); }
+
+  .foil { background: var(--foil); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent !important; animation: sheen 6s ease-in-out infinite; }
+  @keyframes sheen { 0%, 100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+  .eyebrow { font: 400 11px var(--sans); letter-spacing: .42em; text-transform: uppercase; color: var(--sage-dark); }
+  .title { font: 400 50px/1.1 var(--script); color: var(--rose); margin: 10px 0 4px; }
+  .lede { font: italic 300 19px/1.5 var(--serif); color: var(--muted); max-width: 320px; margin: 0 auto; }
+  .flourish { display: block; width: 190px; height: 22px; margin: 18px auto 0; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1.1s ease, transform 1.1s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- opening: gatefold card ---------- */
+  .gate { position: fixed; inset: 0; z-index: 100; display: flex; justify-content: center; perspective: 1600px; cursor: pointer; transition: visibility 0s 2.4s; }
+  .gate.open { visibility: hidden; pointer-events: none; }
+  .gate-frame { position: relative; width: 100%; max-width: 460px; height: 100%; }
+  .door { position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden;
+    background: var(--grain), radial-gradient(120% 70% at 50% 42%, #fffaf4, var(--paper) 68%, #efdccf);
+    transition: transform 1.6s cubic-bezier(.65,.02,.25,1) .15s, box-shadow 1.6s; }
+  .door.l { left: 0; transform-origin: left center; }
+  .door.r { right: 0; transform-origin: right center; }
+  .door.l::before, .door.r::before { content: ""; position: absolute; top: 0; height: 64%; width: 1px; z-index: 2; background: linear-gradient(rgba(184,144,74,.6) 80%, transparent); }
+  .door.l::before { right: 0; } .door.r::before { left: 0; }
+  .gate.open .door.l { transform: rotateY(-108deg); box-shadow: 30px 0 60px rgba(0,0,0,.22); }
+  .gate.open .door.r { transform: rotateY(108deg); box-shadow: -30px 0 60px rgba(0,0,0,.22); }
+  .door::after { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(184,144,74,.55); border-radius: 4px; box-shadow: inset 0 0 0 4px rgba(248,239,230,1), inset 0 0 0 5px rgba(184,144,74,.35); }
+  .door.l::after { right: -14px; border-right: 0; } .door.r::after { left: -14px; border-left: 0; }
+  .crest-half { position: absolute; top: 14%; width: min(92vw, 400px); aspect-ratio: 875 / 900; background: url(assets/crest.jpg) center / cover;
+    -webkit-mask-image: radial-gradient(closest-side, #000 86%, transparent); mask-image: radial-gradient(closest-side, #000 86%, transparent); }
+  .door.l .crest-half { right: calc(min(92vw, 400px) / -2); }
+  .door.r .crest-half { left: calc(min(92vw, 400px) / -2); }
+  .gate-text { position: absolute; left: 0; right: 0; bottom: 9%; text-align: center; z-index: 3; transition: opacity .5s; }
+  .gate.open .gate-text, .gate.open .ribbon { opacity: 0; }
+  .gate-text .names { font: 400 46px/1 var(--script); color: var(--rose); }
+  .gate-text .names em { font: italic 400 24px var(--serif); margin: 0 8px; }
+  .gate-text small { display: block; font: 400 10px var(--sans); letter-spacing: .4em; color: var(--sage-dark); margin-top: 14px; }
+  .tap { display: inline-block; margin-top: 18px; padding: 9px 24px; border-radius: 999px; border: 1px solid rgba(184,144,74,.6);
+    font: 400 10px var(--sans); letter-spacing: .34em; color: var(--rose-dark); background: rgba(242,198,207,.22); animation: glow 2.2s ease-in-out infinite; }
+  @keyframes glow { 50% { background: rgba(242,198,207,.55); box-shadow: 0 0 22px rgba(242,198,207,.9); } }
+  .ribbon { position: absolute; z-index: 4; left: 50%; top: 59%; width: 64px; height: 64px; margin: -32px 0 0 -32px; transition: transform .6s ease, opacity .6s; animation: bob 2.6s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(-4px) scale(1.04); } }
+  .gate.open .ribbon { animation: none; transform: scale(1.4); }
+
+  #petals { position: fixed; inset: 0; pointer-events: none; z-index: 40; width: 100%; height: 100%; }
+
+  /* ---------- hero: stationery card with an arched photo window ---------- */
+  .hero { padding: 54px 22px 58px; }
+  .hero .frame { position: absolute; inset: 12px; border: 1px solid rgba(184,144,74,.5); border-radius: 6px; pointer-events: none;
+    box-shadow: inset 0 0 0 5px var(--paper), inset 0 0 0 6px rgba(184,144,74,.28); }
+  .hero .eyebrow { font-size: 12px; letter-spacing: .5em; }
+  .hero .eyebrow b { font-weight: 500; }
+  .names { font: 400 54px/1.1 var(--script); color: var(--rose); margin-top: 10px; white-space: nowrap; }
+  .names .amp { display: inline-block; font: italic 400 34px var(--serif); margin: 0 6px; transform: translateY(-6px); }
+  .hero .fwo { font: italic 300 18px var(--serif); color: var(--muted); margin-top: 4px; }
+  .arch { position: relative; width: 290px; height: 380px; margin: 26px auto 0; }
+  .arch::before { content: ""; position: absolute; inset: -9px; border: 1px solid rgba(184,144,74,.7); border-radius: 160px 160px 10px 10px; }
+  .arch .ph { position: absolute; inset: 0; border-radius: 150px 150px 6px 6px; overflow: hidden; box-shadow: 0 18px 40px rgba(90,60,40,.22); }
+  .arch .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 56% 50%; display: block; animation: kb 24s ease-in-out infinite alternate; }
+  .arch .ph img { transform-origin: 56% 50%; }
+  @keyframes kb { from { transform: scale(1); } to { transform: scale(1.04); } }
+  .arch .sparkle { position: absolute; top: -26px; left: 50%; width: 30px; height: 30px; margin-left: -15px; }
+
+  /* the date medallion: frosted glass to wipe */
+  .medal { position: relative; width: 216px; height: 216px; margin: -50px auto 0; border-radius: 50%; touch-action: none; z-index: 2;
+    box-shadow: 0 16px 34px rgba(90,60,40,.28); }
+  .medal .under, .medal canvas { position: absolute; inset: 0; border-radius: 50%; }
+  .medal .under { display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 35%, #fffdf9, #f8ece3 70%, #f1ddd2); }
+  .medal .under small { font: 400 10px var(--sans); letter-spacing: .4em; color: var(--sage-dark); }
+  .medal .under b { font: 400 24px/1.2 var(--script); letter-spacing: 0; margin: 10px 0 4px; white-space: nowrap; }
+  .medal .under b sup { font-size: .55em; vertical-align: .75em; margin-left: 1px; }
+  .medal .under b i { font-style: normal; font-weight: 300; margin: 0 4px; }
+  .medal .under span { font: 400 15px var(--sans); letter-spacing: .5em; color: var(--night); padding-left: .5em; }
+  .medal .under em { font: italic 300 15px var(--serif); color: var(--rose); margin-top: 6px; }
+  .medal::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; border: 1px solid rgba(184,144,74,.75); pointer-events: none;
+    box-shadow: inset 0 0 0 7px rgba(248,239,230,.0), 0 0 0 0 transparent; z-index: 3; }
+  .medal canvas { width: 100%; height: 100%; cursor: grab; transition: opacity .9s; }
+  .medal canvas.done { opacity: 0; pointer-events: none; }
+  .hint { font: 400 10px var(--sans); letter-spacing: .34em; color: var(--muted); margin-top: 20px; transition: opacity .6s; }
+  .hint.gone { opacity: 0; }
+
+  .countwrap { opacity: 0; transform: translateY(12px); transition: opacity 1s, transform 1s; margin-top: -6px; }
+  .countwrap.show { opacity: 1; transform: none; }
+  .count { display: flex; justify-content: center; align-items: stretch; }
+  .count div { width: 74px; padding: 4px 0; }
+  .count div + div { border-left: 1px solid rgba(184,144,74,.45); }
+  .count b { display: block; font: 400 38px/1.05 var(--serif); color: var(--night); }
+  .count span { font: 400 9px var(--sans); letter-spacing: .3em; color: var(--sage-dark); }
+  .until { font: italic 300 18px var(--serif); color: var(--rose); margin-top: 12px; }
+
+  /* ---------- the invitation from our families ---------- */
+  .invite { background: linear-gradient(var(--paper), var(--paper-2)); }
+  .invite .paper { position: relative; margin: 0 auto; max-width: 360px; padding: 46px 22px 40px; background: #fffaf5 var(--grain); border-radius: 160px 160px 8px 8px;
+    border: 1px solid rgba(184,144,74,.55); box-shadow: inset 0 0 0 6px #fffaf5, inset 0 0 0 7px rgba(184,144,74,.3), 0 18px 36px rgba(90,60,40,.12); }
+  .shri { font: 400 17px/1.5 "Tiro Devanagari Hindi", serif; color: var(--rose-dark); }
+  .role { font: 400 10.5px var(--sans); letter-spacing: .38em; color: var(--sage-dark); margin-top: 18px; }
+  .nm { font: 500 17px/1.5 var(--serif); color: var(--ink); margin-top: 6px; white-space: nowrap; }
+  .invite .paper { padding-left: 12px; padding-right: 12px; }
+  .nm i { font-style: italic; margin: 0 3px; color: var(--gold); }
+  .inv-txt { font: italic 300 18px/1.5 var(--serif); color: var(--muted); margin-top: 10px; }
+  .inv-name { font: 400 52px/1.1 var(--script); color: var(--rose); margin-top: 8px; }
+  .inv-name small { display: block; font: 400 10.5px var(--sans); letter-spacing: .38em; color: var(--muted); margin-top: 2px; }
+  .inv-with { font: italic 300 20px var(--serif); color: var(--gold); margin-top: 8px; }
+  .closing { font: italic 300 19px/1.5 var(--serif); color: var(--ink); margin-top: 20px; }
+
+  /* ---------- functions ---------- */
+  .fns { display: grid; gap: 22px; margin-top: 30px; }
+  .fn { position: relative; background: #fffaf5 var(--grain); border-radius: 8px; overflow: hidden; border: 1px solid rgba(184,144,74,.5);
+    box-shadow: inset 0 0 0 5px #fffaf5, inset 0 0 0 6px rgba(184,144,74,.25), 0 14px 30px rgba(90,60,40,.1); }
+  .fn-art { position: relative; height: 150px; margin: 10px 10px 0; border-radius: 120px 120px 4px 4px; overflow: hidden; background: linear-gradient(160deg, var(--c1), var(--c2)); }
+  .fn-art .sf-art-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .fn-body { padding: 16px 18px 20px; }
+  .fn-day { font: 400 10.5px var(--sans); letter-spacing: .34em; color: var(--sage-dark); }
+  .fn h3 { font: 400 40px/1.1 var(--script); color: var(--rose); margin-top: 4px; }
+  .fn .hi { font: 400 15px "Tiro Devanagari Hindi", serif; color: var(--gold); }
+  .fn .tm { font: 400 10.5px var(--sans); letter-spacing: .26em; color: var(--muted); margin-top: 8px; }
+  .fn .note { font: italic 300 17px/1.45 var(--serif); color: var(--ink); margin-top: 8px; }
+  .fn .dress { margin-top: 12px; padding-top: 12px; border-top: 1px dashed rgba(184,144,74,.45); font: italic 300 16px var(--serif); color: var(--muted); }
+  .fn .dress b { display: block; font: 400 10px var(--sans); letter-spacing: .32em; color: var(--gold); font-style: normal; margin-bottom: 2px; }
+
+  /* ---------- dress-code cards (one per function) ---------- */
+  .dc { position: relative; background: #fffbf6 var(--grain); padding: 30px 26px 26px; text-align: center; border-radius: 4px;
+    box-shadow: 0 14px 30px rgba(90,60,40,.1); }
+  .dc::before { content: ""; position: absolute; inset: 7px; border: 8px solid transparent; pointer-events: none;
+    border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cg id='c'%3E%3Cellipse cx='2' cy='4' rx='1.6' ry='.8' fill='%2398b07e' transform='rotate(-35 2 4)'/%3E%3Cellipse cx='6' cy='4' rx='1.6' ry='.8' fill='%2398b07e' transform='rotate(35 6 4)'/%3E%3Ccircle cx='4' cy='4' r='1.5' fill='%23e79aac'/%3E%3Ccircle cx='4' cy='4' r='.5' fill='%23f4d48c'/%3E%3C/g%3E%3Cuse href='%23c' x='8'/%3E%3Cuse href='%23c' x='16'/%3E%3Cuse href='%23c' y='8'/%3E%3Cuse href='%23c' x='8' y='8'/%3E%3Cuse href='%23c' x='16' y='8'/%3E%3Cuse href='%23c' y='16'/%3E%3Cuse href='%23c' x='8' y='16'/%3E%3Cuse href='%23c' x='16' y='16'/%3E%3C/svg%3E") 8 round; }
+  .dc::after { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(231,154,172,.55); pointer-events: none; }
+  .dc-decor { position: absolute; top: 15px; width: 64px; height: 97px; }
+  .dc-title.long { font-size: 31px; letter-spacing: .04em; margin-top: 18px; }
+  .dc-decor.l { left: 17px; } .dc-decor.r { right: 17px; transform: scaleX(-1); }
+  .dc-decor svg { width: 100%; height: 100%; overflow: visible; }
+  .dc-day { position: relative; font: 400 10px var(--sans); letter-spacing: .3em; color: var(--sage-dark); margin-top: 8px; }
+  .dc-title { position: relative; font: 400 42px/1.05 Italiana, var(--serif); letter-spacing: .06em; color: var(--accent); margin-top: 12px; }
+  .dc .hi { font: 400 15px "Tiro Devanagari Hindi", serif; color: var(--gold); margin-top: 2px; }
+  .dc-sub { font: 500 23px/1.2 var(--serif); color: var(--accent); margin-top: 10px; }
+  .dc-desc { font: 400 16.5px/1.45 var(--serif); color: var(--ink); margin: 12px auto 0; max-width: 300px; }
+  .dc-lbl { font: 400 10px var(--sans); letter-spacing: .34em; text-transform: uppercase; color: var(--accent); margin-top: 20px; }
+  .dc-one { font: 400 19px/1.4 var(--serif); color: var(--ink); margin: 8px auto 0; max-width: 280px; }
+  .dc-code { display: grid; gap: 6px; margin-top: 10px; }
+  .dc-code p { font: 400 16.5px/1.35 var(--serif); color: var(--ink); }
+  .dc-code b { display: block; font: 400 9.5px var(--sans); letter-spacing: .3em; color: var(--muted); }
+  .dc-look { display: block; width: calc(100% - 8px); height: auto; margin: 22px auto 4px; border-radius: 6px; background: #f8e9e1;
+    box-shadow: 0 0 0 3px #fffbf6, 0 0 0 4px rgba(184,144,74,.55), 0 12px 22px rgba(90,60,40,.16); }
+  .dc .sign { display: block; width: 100%; height: auto; margin: -8px 0 2px; overflow: visible; }
+  .dc .rack { display: block; width: 100%; height: auto; margin: 18px 0 0; filter: drop-shadow(0 4px 4px rgba(90,60,40,.16)); }
+  .dc-venue { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; padding: 5px 14px 5px 11px; border-radius: 20px;
+    border: 1px solid rgba(184,144,74,.45); background: rgba(255,255,255,.55); font: 500 17px var(--serif); color: var(--accent); }
+  .dc-venue svg { width: 10px; height: 14px; flex: none; }
+  .dc-ps { margin: 14px auto 0; max-width: 290px; padding: 10px 14px; border: 1px dashed rgba(184,144,74,.6); border-radius: 6px; background: #fff6f0;
+    font: italic 400 16px/1.4 var(--serif); color: var(--ink); transform: rotate(-1.2deg); }
+  .dc-sw { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
+  .dc-sw i { width: 24px; height: 24px; border-radius: 50%; background: var(--s);
+    box-shadow: inset -3px -4px 6px rgba(0,0,0,.16), inset 3px 3px 5px rgba(255,255,255,.45), 0 3px 6px rgba(90,60,40,.18); }
+  .dc-tag { font: italic 400 19px var(--serif); color: var(--gold); margin-top: 14px; }
+  .dc .flourish { margin: 8px auto 0; }
+  .dc .tm { font: 400 10px var(--sans); letter-spacing: .26em; color: var(--muted); margin-top: 6px; }
+
+  /* ---------- RSVP ---------- */
+  .rsvp { background: linear-gradient(var(--paper), var(--paper-2)); }
+  .paper-card { position: relative; margin: 26px auto 0; max-width: 380px; padding: 26px 22px 24px; text-align: left; border-radius: 6px;
+    background: #fffbf6 var(--grain); border: 1px solid rgba(184,144,74,.45);
+    box-shadow: inset 0 0 0 5px #fffbf6, inset 0 0 0 6px rgba(184,144,74,.22), 0 14px 30px rgba(90,60,40,.1); }
+  .paper-card .hp { position: absolute; left: -9999px; }
+  .fld { display: block; border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+  .fld > span, .fld legend { display: block; padding: 0; margin-bottom: 8px; font: 400 10px var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--sage-dark); }
+  .fld i { font-style: normal; letter-spacing: .1em; text-transform: none; color: var(--muted); }
+  .gnames { display: grid; gap: 8px; }
+  .fld[hidden] { display: none; }
+  .fld input[name="name"], .fld input[name="phone"], .fld textarea, .gnames input { width: 100%; padding: 11px 13px; border-radius: 4px; border: 1px solid rgba(184,144,74,.45); background: #fffdf9;
+    font: 400 17px var(--serif); color: var(--ink); resize: vertical; }
+  .gnames input.missing { border-color: #a3172a; background: #fff3f3; }
+  .gerr { font: italic 400 15px var(--serif); color: #a3172a; margin: 14px 0 0; }
+  .gerr:empty { display: none; }
+  .fld input:focus-visible, .fld textarea:focus-visible, .pills input:focus-visible + span, .chips input:focus-visible + span,
+    .stepper button:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+  .fld ::placeholder { color: #b5a39b; font-style: italic; }
+  .pills { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pills.three { grid-template-columns: repeat(3, 1fr); }
+  .pills label, .chips label { position: relative; cursor: pointer; }
+  .pills input, .chips input { position: absolute; opacity: 0; pointer-events: none; }
+  .pills span { display: block; padding: 11px 6px; text-align: center; border-radius: 999px; border: 1px solid rgba(184,144,74,.5);
+    font: 500 16px var(--serif); color: var(--ink); background: #fffdf9; transition: background .25s, color .25s, border-color .25s; }
+  .pills input:checked + span { background: var(--rose-dark); border-color: var(--rose-dark); color: #fff8f0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips span { display: inline-block; padding: 7px 13px; border-radius: 999px; border: 1px dashed rgba(184,144,74,.6); background: #fffdf9;
+    font: 400 15px var(--serif); color: var(--muted); transition: all .25s; }
+  .chips input:checked + span { border-style: solid; border-color: var(--gold); background: #f8ecd2; color: var(--ink); }
+  .chips input:checked + span::before { content: "✓ "; color: var(--gold); }
+  .stepper { display: inline-flex; align-items: center; border: 1px solid rgba(184,144,74,.5); border-radius: 999px; background: #fffdf9; overflow: hidden; }
+  .stepper button { width: 42px; height: 40px; border: 0; background: none; font: 400 22px var(--serif); color: var(--rose-dark); cursor: pointer; }
+  .stepper input { width: 46px; border: 0; background: none; text-align: center; font: 500 19px var(--serif); color: var(--ink); -moz-appearance: textfield; }
+  .stepper input::-webkit-inner-spin-button, .stepper input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  #rsvpForm:has(input[value="Regretfully declines"]:checked) .if-yes { display: none; }
+  .paper-card .btn { width: 100%; justify-content: center; margin-top: 4px; }
+  .paper-card .err { min-height: 0; font: italic 400 15px var(--serif); color: #a3172a; margin: -6px 0 8px; }
+  .paper-card .err:empty { display: none; }
+  .paper-card.sent > :not(.done) { display: none; }
+  .paper-card .done { text-align: center; padding: 10px 0 4px; animation: pop .7s cubic-bezier(.3,1.4,.5,1); }
+  .paper-card .done h3 { font: 400 36px/1.15 var(--script); color: var(--rose); margin-top: 8px; }
+  .paper-card .done p { font: italic 300 17px/1.45 var(--serif); color: var(--muted); margin-top: 6px; }
+  .done .seal { width: 64px; height: 64px; filter: drop-shadow(0 4px 6px rgba(90,30,50,.3)); }
+  .paper-card .done .env { font-size: 46px; line-height: 1; font-style: normal; }
+  @keyframes pop { from { opacity: 0; transform: scale(.85) translateY(8px); } to { opacity: 1; transform: none; } }
+
+  /* ---------- venue ---------- */
+  .venue { background: linear-gradient(var(--paper), var(--paper-2)); }
+  .map { margin: 26px auto 0; max-width: 360px; border-radius: 160px 160px 8px 8px; overflow: hidden; border: 1px solid rgba(184,144,74,.6);
+    box-shadow: 0 0 0 6px #fffaf5, 0 0 0 7px rgba(184,144,74,.3), 0 18px 34px rgba(90,60,40,.16); }
+  .map img { display: block; width: 100%; height: auto; aspect-ratio: 760 / 703; object-fit: cover; }
+  .addr { font: 400 17px/1.5 var(--serif); color: var(--ink); margin-top: 22px; }
+  .btn.solid { background: var(--rose-dark); color: #fff8f0; border-color: var(--rose-dark); }
+  .reach { display: grid; gap: 12px; margin-top: 34px; text-align: left; }
+  .reach h3 { text-align: center; font: 400 40px var(--script); color: var(--rose); }
+  .rc { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; background: #fffaf5; border: 1px solid rgba(184,144,74,.4); border-radius: 14px; padding: 14px; }
+  .rc .ico { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(242,198,207,.55); color: var(--rose-dark); font-size: 19px; }
+  .rc b { display: block; font: 400 10.5px var(--sans); letter-spacing: .3em; color: var(--rose-dark); text-transform: uppercase; }
+  .rc span { display: block; font: 400 16.5px/1.45 var(--serif); color: var(--ink); margin-top: 4px; }
+  footer p.rsvp-by { position: relative; font: 400 16px/1.5 var(--serif); margin: 18px auto 0; max-width: 300px; }
+  footer p.rsvp-by span { display: block; text-transform: uppercase; font: 400 10px var(--sans); letter-spacing: .34em; opacity: .75; margin-bottom: 4px; }
+  footer p.fam { position: relative; font: italic 300 18px var(--serif); margin-top: 6px; }
+  footer .why { position: relative; display: block; font: italic 300 15px var(--serif); opacity: 0; max-height: 0; transition: opacity .5s, max-height .5s; }
+  footer .why.show { opacity: .9; max-height: 60px; margin-top: 8px; }
+
+  /* ---------- polaroids ---------- */
+  .moments { background: var(--paper-2); padding-bottom: 54px; }
+  .stack { position: relative; width: 250px; height: 330px; margin: 40px auto 34px; touch-action: pan-y; }
+  .pol { position: absolute; inset: 0; background: #fffdf9; padding: 12px 12px 48px; border-radius: 3px; box-shadow: 0 16px 34px rgba(90,60,40,.2), 0 1px 2px rgba(0,0,0,.08);
+    transition: transform .65s cubic-bezier(.3,.7,.3,1), opacity .5s; cursor: grab; user-select: none; }
+  .pol::before { content: ""; position: absolute; z-index: 2; top: -12px; left: 50%; width: 96px; height: 26px; margin-left: -48px; transform: rotate(-4deg);
+    background: repeating-linear-gradient(45deg, rgba(242,198,207,.85) 0 6px, rgba(248,222,228,.85) 6px 12px); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .pol img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .pol p { position: absolute; left: 0; right: 0; bottom: 10px; font: 500 23px var(--hand); color: var(--ink); }
+  .pol.fly { transition: transform .55s ease-in, opacity .55s; opacity: 0; }
+  .stack-hint { font: 400 10px var(--sans); letter-spacing: .34em; color: var(--muted); }
+
+  /* ---------- celebrations ---------- */
+  .events { background: linear-gradient(var(--paper-2), var(--paper)); }
+  .card { position: relative; margin: 66px auto 0; max-width: 340px; padding: 70px 24px 28px; background: #fffaf5 var(--grain); border-radius: 6px;
+    border: 1px solid rgba(184,144,74,.55); box-shadow: inset 0 0 0 6px #fffaf5, inset 0 0 0 7px rgba(184,144,74,.3), 0 18px 36px rgba(90,60,40,.12); }
+  .card .seal { position: absolute; top: -44px; left: 50%; width: 92px; height: 92px; margin-left: -46px; border-radius: 50%; background: #fff url(assets/crest.jpg) center / 118%;
+    box-shadow: 0 0 0 4px #fffaf5, 0 0 0 5px rgba(184,144,74,.6), 0 10px 22px rgba(90,60,40,.2); }
+  .card p { font: italic 300 19px/1.55 var(--serif); color: var(--ink); }
+  .card .when { font: 400 11px var(--sans); letter-spacing: .4em; color: var(--sage-dark); margin-bottom: 10px; }
+  .ev-list { display: grid; gap: 16px; text-align: center; }
+  .ev h3 { font: 400 34px/1.1 var(--script); color: var(--rose); }
+  .ev p { font: 400 11px var(--sans); letter-spacing: .26em; color: var(--muted); font-style: normal; }
+  .btn { display: inline-flex; gap: 10px; align-items: center; margin-top: 26px; padding: 13px 26px; border-radius: 999px; cursor: pointer; text-decoration: none;
+    border: 1px solid var(--gold); color: var(--rose-dark); background: rgba(255,250,244,.7); font: 400 11px var(--sans); letter-spacing: .3em; text-transform: uppercase; transition: background .3s; }
+  .btn:hover { background: rgba(242,198,207,.35); }
+
+  /* ---------- footer ---------- */
+  footer { position: relative; text-align: center; padding: 56px 20px 64px; color: #f2e4d2; background: radial-gradient(120% 90% at 50% 0%, #2b3a57, var(--night) 60%, #141c2c); overflow: hidden; }
+  footer .star { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #fff3d6; opacity: .3; animation: tw 3s ease-in-out infinite; }
+  @keyframes tw { 50% { opacity: 1; transform: scale(1.6); } }
+  footer .names { font-size: 50px; position: relative; }
+  footer .foil { background-image: var(--foil-bright); background-size: 220% 100%; }
+  footer .tag { position: relative; display: inline-block; margin-top: 14px; font: 400 15px var(--sans); letter-spacing: .16em; cursor: pointer; padding-bottom: 3px; border-bottom: 1px solid rgba(233,201,131,.45); }
+  footer small { position: relative; display: block; margin-top: 16px; font: 300 10px var(--sans); letter-spacing: .4em; opacity: .8; }
+  .deploy { position: fixed; z-index: 95; left: 50%; bottom: 26px; width: min(320px, 86vw); transform: translate(-50%, 30px); opacity: 0; pointer-events: none;
+    background: #121b2d; color: #d8f5d0; font: 12px/1.6 ui-monospace, Menlo, monospace; border-radius: 12px; padding: 12px 14px; border: 1px solid #2c3d5c;
+    box-shadow: 0 14px 34px rgba(0,0,0,.4); transition: transform .4s, opacity .4s; text-align: left; }
+  .deploy.show { transform: translate(-50%, 0); opacity: 1; }
+  .deploy .bar { height: 5px; margin: 7px 0; background: #243552; border-radius: 3px; overflow: hidden; }
+  .deploy .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--blush), #f2d79b); transition: width 1.6s ease; }
+  .deploy.show .bar i { width: 100%; }
+
+  .music { position: fixed; z-index: 60; bottom: 14px; right: max(12px, calc(50% - 230px + 12px)); width: 38px; height: 38px; border-radius: 50%;
+    border: 1px solid var(--gold); background: rgba(255,250,244,.9); color: var(--rose); font-size: 16px; cursor: pointer; display: none; }
+  .music.show { display: block; } .music.off { opacity: .6; text-decoration: line-through; }
+
+  /* ---------- wardrobe planner: dress-code cards on hangers, one slide per function ---------- */
+  .wardrobe { margin: 26px -24px 0; }
+  .ward-tabs { display: flex; justify-content: center; gap: 4px; padding: 0 10px; }
+  .ward-tabs button { flex: 1 1 0; max-width: 84px; background: none; border: 0; cursor: pointer; padding: 4px 2px 6px; color: var(--muted);
+    font: 400 9px/1.25 var(--sans); letter-spacing: .14em; text-transform: uppercase; transition: color .3s; }
+  .ward-tabs button svg { display: block; width: 30px; height: 15px; margin: 0 auto 4px; transition: transform .4s; }
+  .ward-tabs button.on { color: var(--rose-dark); }
+  .ward-tabs button.on svg { transform: translateY(-2px) scale(1.15); }
+  .ward-stage { position: relative; margin-top: 10px; }
+  .rail { position: absolute; z-index: 2; left: 14px; right: 14px; top: 10px; height: 7px; border-radius: 4px; pointer-events: none;
+    background: linear-gradient(#f3dfa6, #c49a52 55%, #8f6a2e); box-shadow: 0 3px 5px rgba(90,60,40,.25); }
+  .rail i { position: absolute; top: -9px; width: 6px; height: 24px; border-radius: 2px; background: linear-gradient(90deg, #8f6a2e, #d9b56b, #8f6a2e); }
+  .rail .l { left: -2px; } .rail .r { right: -2px; }
+  .ward-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    --sw: min(360px, 86vw); padding: 0 calc(50% - var(--sw) / 2) 26px; overscroll-behavior-x: contain; }
+  .hang .dc { padding-left: 20px; padding-right: 20px; }
+  .hang .dc-decor { width: 48px; height: 73px; }
+  .hang .dc-title { font-size: 36px; margin-top: 16px; }
+  .hang .dc-title.long { font-size: 26px; margin-top: 24px; }
+  .hang .dc-day { margin-top: 10px; }
+  .ward-track::-webkit-scrollbar { display: none; }
+  .hang { flex: 0 0 var(--sw); scroll-snap-align: center; position: relative; padding-top: 58px; transform-origin: 50% 6px;
+    transition: transform .3s; transform: scale(.94); }
+  .hang.on { transform: none; }
+  /* the incoming card swings on its hook while it slides in; rotate runs on its own, so the grow/shrink keeps working */
+  .hang.swing { animation: swing 1.6s cubic-bezier(.3,.6,.4,1); }
+  @keyframes swing { 0% { rotate: calc(var(--d, 1) * 5deg); } 30% { rotate: calc(var(--d, 1) * -3deg); } 55% { rotate: calc(var(--d, 1) * 1.6deg); } 78% { rotate: calc(var(--d, 1) * -.6deg); } 100% { rotate: 0deg; } }
+  .hanger { position: absolute; z-index: 3; top: 2px; left: 50%; width: 210px; height: 68px; transform: translateX(-50%); overflow: visible;
+    filter: drop-shadow(0 3px 3px rgba(90,60,40,.25)); }
+  .hang .dc { margin-top: 0; }
+  /* side arrows on the card edges so it is clear on a phone that there are more cards */
+  .ward-side { position: absolute; z-index: 4; top: 46%; width: 40px; height: 40px; margin-top: -20px; border-radius: 50%; cursor: pointer;
+    border: 1px solid rgba(184,144,74,.75); background: rgba(255,250,245,.94); color: var(--rose-dark); font: 400 24px/1 var(--serif);
+    display: grid; place-items: center; padding: 0 0 3px; box-shadow: 0 4px 12px rgba(90,60,40,.22); transition: opacity .3s; }
+  .ward-side.prev { left: 6px; } .ward-side.next { right: 6px; }
+  .ward-side:disabled { opacity: 0; pointer-events: none; }
+  .ward-side.next.nudge { animation: nudge 1.4s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+  @media (prefers-reduced-motion: reduce) { .ward-side.next.nudge { animation: none; } }
+  .ward-nav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 2px; }
+  .ward-nav button { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(184,144,74,.6); background: #fffaf5; color: var(--rose-dark);
+    font: 400 22px/1 var(--serif); cursor: pointer; }
+  .ward-nav button:disabled { opacity: .35; cursor: default; }
+  .ward-nav span { font: 400 11px var(--sans); letter-spacing: .3em; color: var(--muted); min-width: 52px; }
+  .wardrobe .stack-hint { margin-top: 10px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hang.swing { animation: none; }
+    .reveal { opacity: 1; transform: none; }
+    .foil, .arch .ph img, .tap, .ribbon, footer .star { animation: none; }
+  }
+</style>
+</head>
+<body class="locked">
+
+<!-- ============ opening: gatefold ============ -->
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="Tap to open the save the date">
+  <div class="gate-frame">
+    <div class="door l"><div class="crest-half"></div></div>
+    <div class="door r"><div class="crest-half"></div></div>
+    <svg class="ribbon" viewBox="0 0 64 64" aria-hidden="true">
+      <defs><radialGradient id="rb" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#fff1c9"/><stop offset=".5" stop-color="#d4a85e"/><stop offset="1" stop-color="#9c7433"/></radialGradient></defs>
+      <path d="M32 32 C18 16 4 20 8 32 C4 44 18 48 32 32 Z M32 32 C46 16 60 20 56 32 C60 44 46 48 32 32 Z" fill="#eab3bf" stroke="#b9566f" stroke-width=".9"/>
+      <path d="M28 34 L20 58 L27 54 L31 60 L32 36 Z M36 34 L44 58 L37 54 L33 60 L32 36 Z" fill="#e09dad" stroke="#b9566f" stroke-width=".7"/>
+      <circle cx="32" cy="32" r="8" fill="url(#rb)"/>
+    </svg>
+    <div class="gate-text">
+      <p class="names">Mukul<em class="foil">&amp;</em>Shruti</p>
+      <small>SOMETHING BEAUTIFUL IS ON ITS WAY</small>
+      <span class="tap">TAP TO OPEN</span>
+    </div>
+  </div>
+</div>
+
+<canvas id="petals" aria-hidden="true"></canvas>
+<button class="music off" id="music" aria-label="Turn music on">♫</button>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#a57b37"/><stop offset=".45" stop-color="#f2d79b"/><stop offset="1" stop-color="#a57b37"/></linearGradient>
+  </defs>
+  <symbol id="flourish" viewBox="0 0 190 22">
+    <g fill="none" stroke="url(#gold)" stroke-width="1" stroke-linecap="round">
+      <path d="M6 11 H70"/><path d="M120 11 H184"/>
+      <path d="M70 11 C78 3 86 3 88 9 C89 13 84 14 83 10"/><path d="M120 11 C112 3 104 3 102 9 C101 13 106 14 107 10"/>
+      <path d="M70 11 C78 19 86 19 88 13"/><path d="M120 11 C112 19 104 19 102 13"/>
+    </g>
+    <path d="M95 5 L99 11 L95 17 L91 11 Z" fill="url(#gold)"/>
+    <circle cx="6" cy="11" r="1.6" fill="#c9a15a"/><circle cx="184" cy="11" r="1.6" fill="#c9a15a"/>
+  </symbol>
+  <symbol id="sparkle" viewBox="0 0 30 30"><path d="M15 0 C16 10 20 14 30 15 C20 16 16 20 15 30 C14 20 10 16 0 15 C10 14 14 10 15 0 Z" fill="url(#gold)"/></symbol>
+</svg>
+
+<main class="app" id="app">
+  <section class="hero wash" id="hero">
+    <div class="frame"></div>
+    <p class="eyebrow reveal"><b class="foil">SAVE THE DATE</b></p>
+    <h1 class="names reveal">Mukul<span class="amp foil">&amp;</span>Shruti</h1>
+    <p class="fwo reveal">are getting married</p>
+    <div class="arch reveal">
+      <svg class="sparkle"><use href="#sparkle"/></svg>
+      <div class="ph"><img src="assets/hero-main.jpg" alt="Mukul and Shruti in Seattle"></div>
+    </div>
+    <div class="medal reveal" id="mist">
+      <div class="under"><small>FRIDAY</small><b class="foil">12<sup>th</sup> February, 2027</b></div>
+      <canvas id="mistCanvas" aria-label="Wipe the mist to reveal the date"></canvas>
+    </div>
+    <p class="hint" id="mistHint">WIPE THE GLASS TO REVEAL THE DATE</p>
+    <div class="countwrap" id="countwrap">
+      <div class="count" id="count">
+        <div><b data-k="d">00</b><span>DAYS</span></div><div><b data-k="h">00</b><span>HOURS</span></div>
+        <div><b data-k="m">00</b><span>MINS</span></div><div><b data-k="s">00</b><span>SECS</span></div>
+      </div>
+      <p class="until">until forever begins</p>
+    </div>
+    <svg class="flourish"><use href="#flourish"/></svg>
+  </section>
+
+  <section class="invite wash reveal" id="invite">
+    <div class="paper">
+      <p class="shri">॥ श्री गणेशाय नमः ॥</p>
+      <svg class="flourish" style="margin-top:10px"><use href="#flourish"/></svg>
+      <p class="nm" style="margin-top:6px">Mrs. Veena <i>&amp;</i> Mr. Sukhvinder Pal Verma</p>
+      <p class="inv-txt">invite you to grace the wedding<br>of their beloved son</p>
+      <h2 class="inv-name">Mukul</h2>
+      <p class="inv-with">with</p>
+      <h2 class="inv-name">Shruti</h2>
+      <p class="role">DAUGHTER OF</p>
+      <p class="nm">Mrs. Prabha <i>&amp;</i> Mr. Rajesh Gupta</p>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="closing">We are looking forward to<br>your gracious presence &amp; blessings</p>
+    </div>
+  </section>
+
+  <section class="moments reveal">
+    <p class="eyebrow">Little moments</p>
+    <h2 class="title">Along the way</h2>
+    <div class="stack" id="stack"></div>
+    <p class="stack-hint">SWIPE OR TAP THE PHOTO</p>
+  </section>
+
+  <section class="events wash reveal" id="events">
+    <p class="eyebrow">Wardrobe planner</p>
+    <h2 class="title">Join us</h2>
+    <div class="wardrobe" id="wardrobe">
+      <div class="ward-tabs" id="wtabs" role="tablist" aria-label="Functions"></div>
+      <div class="ward-stage">
+        <div class="rail" aria-hidden="true"><i class="l"></i><i class="r"></i></div>
+        <div class="ward-track" id="fns"></div>
+        <button type="button" class="ward-side prev" id="wsprev" aria-label="Previous outfit">‹</button>
+        <button type="button" class="ward-side next nudge" id="wsnext" aria-label="Next outfit">›</button>
+      </div>
+      <div class="ward-nav">
+        <button type="button" id="wprev" aria-label="Previous outfit">‹</button>
+        <span id="wcount">1 / 5</span>
+        <button type="button" id="wnext" aria-label="Next outfit">›</button>
+      </div>
+      <p class="stack-hint">SWIPE THE HANGERS &nbsp;→</p>
+    </div>
+    <a class="btn" id="cal" href="#">✦&nbsp; Add to calendar</a>
+    <svg class="flourish"><use href="#flourish"/></svg>
+  </section>
+
+  <section class="venue wash reveal" id="venue">
+    <p class="eyebrow">The venue</p>
+    <h2 class="title">Royal Pepper</h2>
+    <p class="lede">Hotels and Resorts</p>
+    <div class="map" id="map"><img src="assets/venue-royal-pepper-hd.jpg" alt="Royal Pepper Hotels and Resorts at dusk" width="1520" height="1406"></div>
+    <p class="addr" id="addr"></p>
+    <a class="btn solid" id="dir" target="_blank" rel="noopener">➤&nbsp; Get directions</a>
+    <div class="reach" id="reach"><h3>How to reach</h3></div>
+    <svg class="flourish"><use href="#flourish"/></svg>
+  </section>
+
+  <!-- RSVP. Posts to the same Google Sheet as the SHAADIFLIX site (CONFIG.rsvpEndpoint). -->
+  <section class="rsvp wash reveal" id="rsvp">
+    <p class="eyebrow">Kindly reply</p>
+    <h2 class="title">RSVP</h2>
+    <p class="lede">We would love to celebrate with you. Kindly reply by <b>10 January 2027</b>.</p>
+
+    <form class="paper-card" id="rsvpForm" name="rsvp" novalidate>
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label class="fld"><span>Your name *</span>
+        <input name="name" required maxlength="80" autocomplete="name" placeholder="e.g. Virat Kohli"></label>
+      <label class="fld"><span>Phone / WhatsApp *</span>
+        <input name="phone" type="tel" required maxlength="20" inputmode="tel" autocomplete="tel" placeholder="e.g. +91 98765 43210"></label>
+      <fieldset class="fld"><legend>Will you join us? *</legend>
+        <div class="pills">
+          <label><input type="radio" name="attending" value="Joyfully accepts" required><span>Joyfully accept 🎉</span></label>
+          <label><input type="radio" name="attending" value="Regretfully declines"><span>Regretfully decline</span></label>
+        </div></fieldset>
+      <div class="if-yes">
+        <div class="fld"><span id="gLbl">Guests (including you)</span>
+          <div class="stepper" role="group" aria-labelledby="gLbl">
+            <button type="button" data-d="-1" aria-label="One fewer guest">−</button>
+            <input name="guests" id="guests" type="number" min="1" max="20" value="1" inputmode="numeric" aria-labelledby="gLbl">
+            <button type="button" data-d="1" aria-label="One more guest">+</button>
+          </div></div>
+        <div class="fld" id="gNamesFld" hidden><span>Names of the other guests</span>
+          <div class="gnames" id="gNames"></div>
+          <p class="err gerr" id="gErr" role="alert"></p>
+          <input type="hidden" name="guest_names" id="guestNames"></div>
+        <fieldset class="fld"><legend>Which days?</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="days" value="8-9 Feb Mehndi" checked><span>8-9 Feb · Mehndi</span></label>
+            <label><input type="checkbox" name="days" value="9 Feb Jaago" checked><span>9 Feb · Jaago</span></label>
+            <label><input type="checkbox" name="days" value="10 Feb Saint & Batna" checked><span>10 Feb · Saint &amp; Batna</span></label>
+            <label><input type="checkbox" name="days" value="11 Feb Sangeet" checked><span>11 Feb · Sangeet</span></label>
+            <label><input type="checkbox" name="days" value="12 Feb Haldi & Wedding" checked><span>12 Feb · Haldi &amp; Wedding</span></label>
+          </div></fieldset>
+      </div>
+      <label class="fld"><span>Blessings / message for us (optional)</span>
+        <textarea name="note" rows="3" maxlength="500"></textarea></label>
+      <p class="err" id="rsvpErr" role="alert"></p>
+      <button class="btn solid" type="submit">✦&nbsp; Send RSVP</button>
+      <div class="done" hidden><svg class="seal" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="#8f3f57"/>
+        <circle cx="30" cy="30" r="20" fill="none" stroke="#e7b9c3" stroke-width="1.2" stroke-dasharray="2 3"/>
+        <path d="M30 41 C19 33 17 27 21 23 c3 -3 7 -2 9 1 c2 -3 6 -4 9 -1 c4 4 2 10 -9 18z" fill="#f6dfe4"/></svg>
+        <h3>Thank you, <span id="rsvpName"></span>!</h3><p id="rsvpMsg"></p></div>
+    </form>
+
+    <svg class="flourish"><use href="#flourish"/></svg>
+  </section>
+
+  <footer id="foot">
+    <p class="fam">with love,<br>Verma family</p>
+    <span class="tag foil" id="tag" role="button" tabindex="0">#MuSkurahat</span>
+    <span class="why" id="why">MUkul + SHRUti hide inside “muskurahat”, a smile.</span>
+  </footer>
+</main>
+
+<script src="lib/sf-art.js"></script>
+<script>
+/* ===================== editable details ===================== */
+const CONFIG = {
+  wedding: '2027-02-12T19:00:00+05:30',   // countdown target, India time
+  // Same Google Apps Script web app as the SHAADIFLIX site, so RSVPs go to the same sheet.
+  rsvpEndpoint: 'https://script.google.com/macros/s/AKfycbwt53jCpf1jP4PVmOQOAf-hpMFPO3EPnIIuQE1AmUyO5dSXJt70Kmc0wlkflVelttPw/exec',
+  music: 'assets/song-vaaroon-flute.mp3', // background song, starts when the doors open
+  musicVolume: 0.3,                       // 30% loudness
+  venue: { name: 'Royal Pepper Hotels and Resorts', address: '87 Milestone, Jaipur – Delhi Expressway, Kathuwas, Haryana 123401',
+           map: 'https://maps.app.goo.gl/xjafAjC6KWaUYyMA8', lat: 28.1431202, lng: 76.6625684 },
+  // one dress-code card per function. look: outfit picture { src, w, h }; set look: '' to draw the gold rack instead
+  functions: [
+    { name: 'Mehndi', hindi: 'मेहंदी', decor: 'marigold', day: 'Monday & Tuesday · 8 & 9 February', time: 'Day', accent: '#4f7a2f',
+      code: "No dress code. It's an intimate home function, so come in whatever feels comfortable.",
+      sw: ['#6f8f3a', '#e8c33a', '#e9687a', '#f6efe0'], hall: 'Patiala (at home)', tag: 'Relaxed, comfy & at home',
+      look: { src: 'assets/look-mehndi.jpg', w: 1448, h: 1086 } },
+    { name: 'Jaago', hindi: 'जागो', decor: 'bells', day: 'Tuesday · 9 February', time: 'Night', accent: '#a3121f',
+      code: 'Patiala salwar with phulkari dupatta or Punjabi lehenga · kurta-pajama with a bright jacket or pagg',
+      sw: ['#c8102e', '#f2b31b', '#6a2c8e', '#1f5f3b'], hall: 'Patiala', tag: 'Bold Punjabi heritage',
+      look: { src: 'assets/look-jaago.jpg', w: 1512, h: 1000 } },
+    { name: 'Saint', hindi: 'सेंट', decor: 'tassels', day: 'Wednesday · 10 February', time: 'Day', accent: '#1f7a7a',
+      code: 'Printed co-ords, flowy dresses or kurta sets · bright shirts with chinos',
+      sw: ['#1f8a8a', '#f0745a', '#3d6fb6', '#f2c94c'], hall: 'Patiala', tag: 'Colourful, relaxed & fun',
+      look: { src: 'assets/look-saint.jpg', w: 1010, h: 1000 } },
+    { name: 'Batna', hindi: 'बटना', decor: 'bells', day: 'Wednesday · 10 February', time: 'Day', accent: '#c8862e',
+      code: 'Light suits, sharara or anarkali · kurta-pajama with a Nehru jacket',
+      sw: ['#e9b824', '#f6efe0', '#8fa86b', '#f1e2b6'], hall: 'Patiala', tag: 'Soft yellows & ivory',
+      look: { src: 'assets/look-batna.jpg', w: 996, h: 1000 } },
+    { name: 'Travel to Resort', hindi: 'रिसॉर्ट की यात्रा', decor: 'stars', day: 'Thursday · 11 February', time: 'Day', accent: '#4a5a78',
+      code: 'Cotton kurta sets or easy co-ords · relaxed shirts, chinos & sneakers',
+      sw: ['#8fb1d6', '#d9c8ad', '#d98a95', '#6b7a3c'], hall: 'Patiala to the resort', tag: 'Easy, breezy & travel-ready',
+      look: { src: 'assets/look-travel.jpg', w: 994, h: 1000 } },
+    { name: 'Shagun, Engagement & Sangeet', hindi: 'शगुन · सगाई · संगीत', decor: 'stars', day: 'Thursday · 11 February', time: 'Evening', accent: '#7a2235',
+      code: 'Indo-western, saree, lehenga or long dress, tuxedo or kurta jacket',
+      sw: ['#d9c3a0', '#5e1f2c', '#a9b0b1', '#1d1d1f'], hall: 'Majestic Manor', tag: 'Sequins & sparkle',
+      look: { src: 'assets/look-sangeet-v2.jpg', w: 952, h: 735 } },
+    { name: 'Haldi Carnival', hindi: 'हल्दी कार्निवल', decor: 'bells', day: 'Friday · 12 February', time: 'Morning', accent: '#c8862e',
+      code: 'Indo-western, co-ord set, sharara or saree, kurta-jacket',
+      sw: ['#f4c6cf', '#bcdcf2', '#d6e3c3', '#f7e3a1'], hall: 'Vivaan', tag: 'Pastel shades',
+      look: { src: 'assets/look-haldi-v2.jpg', w: 842, h: 660 } },
+    { name: 'Wedding', hindi: 'शादी', decor: 'chandelier', day: 'Friday · 12 February', time: 'Evening', accent: '#7a1f2b',
+      code: 'Traditional lehenga & saree, suit, kurta-jacket, bandhgala',
+      sw: ['#b3262d', '#f3ead8', '#d9a08f', '#5a2e24'], hall: 'Olivia', tag: 'Traditional & royal attire',
+      ps: 'P.S. Please leave your own shaadi lehenga at home. Only one bride gets to be the showstopper this time! 😉',
+      look: { src: 'assets/look-shaadi-v2.jpg', w: 910, h: 695 } },
+  ],
+  reach: [
+    { ico: '✈', title: 'By air', text: 'Indira Gandhi International Airport, Delhi (DEL) is the nearest, about 2 hours by road. Jaipur (JAI) is about 3½ hours away.' },
+    { ico: '🚆', title: 'By train', text: 'Rewari Junction is the nearest major railway station, a short drive from the resort.' },
+    { ico: '🚗', title: 'By road', text: 'The resort is on the Delhi – Jaipur highway (NH-48) at the 87 km milestone. Taxis from Delhi and Gurugram are easy to book.' },
+    { ico: '🧣', title: 'Good to know', text: 'February evenings are cool, about 8–24 °C, so do carry a warm layer.' },
+  ],
+  photos: [
+    { src: 'assets/g2-city.jpg',     cap: 'city lights' },
+    { src: 'assets/g2-editorial.jpg', cap: 'after hours' },
+    { src: 'assets/g2-autumn.jpg',   cap: 'golden fall' },
+    { src: 'assets/g2-rooftop.jpg',  cap: 'rooftop strolls' },
+  ],
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+/* ============================================================ */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = id => document.getElementById(id);
+
+// ---- opening
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+scrollTo(0, 0);
+const gate = $('gate');
+function openGate() {
+  if (gate.classList.contains('open')) return;
+  gate.classList.add('open');
+  Music.start();
+  setTimeout(() => { document.body.classList.remove('locked'); watchReveals(); }, 900);
+  setTimeout(() => gate.remove(), 2500);
+}
+gate.addEventListener('click', openGate);
+gate.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGate(); } });
+
+// ---- reveal on scroll
+const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { threshold: .2 });
+function watchReveals() {
+  document.querySelectorAll('.hero .reveal').forEach((el, i) => setTimeout(() => el.classList.add('in'), 200 + i * 240));
+  document.querySelectorAll('section.reveal').forEach(el => ro.observe(el));
+}
+
+// ---- countdown
+const target = new Date(CONFIG.wedding);
+function tick() {
+  const d = Math.max(0, target - Date.now()) / 1000;
+  const v = { d: Math.floor(d / 86400), h: Math.floor(d % 86400 / 3600), m: Math.floor(d % 3600 / 60), s: Math.floor(d % 60) };
+  document.querySelectorAll('#count b').forEach(b => b.textContent = String(v[b.dataset.k]).padStart(2, '0'));
+}
+tick(); setInterval(tick, 1000);
+
+// ---- frosted medallion: wipe with a finger or the mouse to reveal the date
+const Mist = (() => {
+  const cv = $('mistCanvas'), box = $('mist'), c = cv.getContext('2d', { willReadFrequently: true });
+  let W, H, down = false, done = false, last = null, moved = 0, strokes = 0;
+  function paint() {
+    const dpr = Math.min(devicePixelRatio || 1, 2); W = box.clientWidth || 196; H = box.clientHeight || 196;
+    cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.globalCompositeOperation = 'source-over';
+    const g = c.createRadialGradient(W * .4, H * .35, 10, W / 2, H / 2, W * .7);
+    g.addColorStop(0, '#fbf7f4'); g.addColorStop(.6, '#efe6ea'); g.addColorStop(1, '#e2e6df');
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < 46; i++) {
+      const x = Math.random() * W, y = Math.random() * H, r = 8 + Math.random() * 26;
+      const rg = c.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, 'rgba(255,255,255,.6)'); rg.addColorStop(1, 'rgba(255,255,255,0)');
+      c.fillStyle = rg; c.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    for (let i = 0; i < 170; i++) {
+      c.fillStyle = `rgba(255,255,255,${.35 + Math.random() * .6})`; c.beginPath();
+      c.arc(Math.random() * W, Math.random() * H, Math.random() * 1.2 + .2, 0, Math.PI * 2); c.fill();
+    }
+    c.strokeStyle = 'rgba(184,144,74,.55)'; c.lineWidth = 1; c.beginPath(); c.arc(W / 2, H / 2, W / 2 - 9, 0, Math.PI * 2); c.stroke();
+    c.textAlign = 'center';
+    c.fillStyle = '#5f7352'; c.font = '400 10px Jost, sans-serif'; c.fillText('✦  O U R   D A T E  ✦', W / 2, H / 2 - 8);
+    c.fillStyle = '#8f3f57'; c.font = 'italic 300 19px "Cormorant Garamond", serif'; c.fillText('wipe the glass', W / 2, H / 2 + 18);
+    c.globalCompositeOperation = 'destination-out';
+  }
+  paint();
+  if (document.fonts) document.fonts.ready.then(() => { if (!done && !down) paint(); });
+  const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; };
+  function wipe(e) {
+    if (!down || done) return;
+    const [x, y] = pos(e);
+    c.lineCap = 'round'; c.lineWidth = 38; c.strokeStyle = 'rgba(0,0,0,.9)'; c.shadowColor = '#000'; c.shadowBlur = 14;
+    if (last) moved += Math.hypot(x - last[0], y - last[1]);
+    c.beginPath(); c.moveTo(...(last || [x, y])); c.lineTo(x, y); c.stroke(); last = [x, y];
+  }
+  // share of the visible disc that has been wiped
+  function cleared() {
+    const d = c.getImageData(0, 0, cv.width, cv.height).data, w = cv.width, h = cv.height, R = w / 2; let n = 0, tot = 0;
+    for (let y = 0; y < h; y += 4) for (let x = 0; x < w; x += 4) {
+      if ((x - R) ** 2 + (y - R) ** 2 > R * R) continue;
+      tot++; if (d[(y * w + x) * 4 + 3] < 60) n++;
+    }
+    return n / tot;
+  }
+  function finish() {
+    if (done) return; done = true; cv.classList.add('done'); $('mistHint').classList.add('gone');
+    burst(box); setTimeout(() => $('countwrap').classList.add('show'), 500);
+  }
+  cv.addEventListener('pointerdown', e => { down = true; last = null; moved = 0; try { cv.setPointerCapture(e.pointerId); } catch (_) {} wipe(e); });
+  cv.addEventListener('pointermove', wipe);
+  // a couple of swipes is enough: reveal after 2 real strokes, or once a little of the glass is clear
+  addEventListener('pointerup', () => { if (!down) return; down = false; if (moved > 30) strokes++; if (strokes >= 2 || cleared() > .35) finish(); });
+  return { finish };
+})();
+
+// ---- petals and bursts
+const P = (() => {
+  const cv = $('petals'), c = cv.getContext('2d');
+  let parts = [];
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); cv.width = innerWidth * d; cv.height = innerHeight * d; c.setTransform(d, 0, 0, d, 0, 0); };
+  size(); addEventListener('resize', size);
+  if (!reduce) setInterval(() => {
+    if (document.hidden || parts.length > 16) return;
+    const a = $('app').getBoundingClientRect();
+    parts.push({ x: a.left + Math.random() * a.width, y: -12, vx: (Math.random() - .5) * .3, vy: .45 + Math.random() * .55, r: Math.random() * 6,
+      vr: (Math.random() - .5) * .03, s: 4 + Math.random() * 4, col: ['#f2c6cf', '#eab3bf', '#f8dde2', '#f3e2c2'][Math.floor(Math.random() * 4)],
+      kind: 'petal', life: 1e9, a: .75 });
+  }, 1100);
+  function heart(s) { c.beginPath(); c.moveTo(0, s * .3); c.bezierCurveTo(-s, -s * .4, -s * .4, -s * 1.1, 0, -s * .4); c.bezierCurveTo(s * .4, -s * 1.1, s, -s * .4, 0, s * .3); c.fill(); }
+  function star(s) { c.beginPath(); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, r = k % 2 ? s * .32 : s; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.fill(); }
+  (function loop() {
+    c.clearRect(0, 0, innerWidth, innerHeight);
+    parts = parts.filter(p => p.y < innerHeight + 20 && p.life-- > 0);
+    for (const p of parts) {
+      p.x += p.vx + Math.sin(p.y / 50) * .3; p.y += p.vy; p.vy += p.g || 0; p.vx *= p.drag || 1; p.r += p.vr;
+      c.save(); c.translate(p.x, p.y); c.rotate(p.r); c.fillStyle = p.col; c.globalAlpha = p.life < 40 ? p.life / 40 : (p.a || .9);
+      if (p.kind === 'heart') heart(p.s); else if (p.kind === 'star') star(p.s);
+      else { c.beginPath(); c.ellipse(0, 0, p.s, p.s * .5, 0, 0, Math.PI * 2); c.fill(); }
+      c.restore();
+    }
+    requestAnimationFrame(loop);
+  })();
+  return { add: p => parts.push(p) };
+})();
+function burst(el) {
+  const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+  const cols = ['#f2d79b', '#eab3bf', '#ffffff', '#c9a15a', '#f2c6cf'];
+  for (let i = 0; i < 70; i++) {
+    const a = Math.random() * Math.PI * 2, sp = 2.5 + Math.random() * 5;
+    P.add({ x: cx, y: cy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 2.5, g: .12, drag: .985, r: 0, vr: (Math.random() - .5) * .3,
+      s: 3 + Math.random() * 4, col: cols[i % 5], kind: ['star', 'heart', 'petal'][i % 3], life: 140 });
+  }
+}
+
+// ---- polaroid stack: the top photo flies off and slips to the back
+(function () {
+  const st = $('stack');
+  st.innerHTML = CONFIG.photos.map(p => `<figure class="pol"><img src="${p.src}" alt="${p.cap}" loading="lazy"><p>${p.cap}</p></figure>`).join('');
+  let cards = [...st.children];
+  const tilt = i => [-3, 4, -6, 2, 6, -2][i % 6];
+  function lay() {
+    cards.forEach((el, i) => {
+      el.style.zIndex = cards.length - i;
+      el.style.transform = `translate(${i * 3}px, ${i * 4}px) rotate(${i === 0 ? -1.5 : tilt(i)}deg)`;
+      el.style.opacity = i > 3 ? 0 : 1;
+    });
+  }
+  function next(dir = 1) {
+    const top = cards[0]; if (top.classList.contains('fly')) return;
+    top.classList.add('fly'); top.style.transform = `translate(${dir * 340}px, -30px) rotate(${dir * 24}deg)`;
+    setTimeout(() => { top.classList.remove('fly'); cards.push(cards.shift()); lay(); }, 520);
+  }
+  let sx = null;
+  st.addEventListener('pointerdown', e => sx = e.clientX);
+  st.addEventListener('pointerup', e => { const dx = sx === null ? 0 : e.clientX - sx; sx = null; next(dx < -20 ? -1 : 1); });
+  lay();
+})();
+
+// ---- functions (drawings from our SHAADIFLIX site), venue and add to calendar
+(function () {
+  // hanging decorations for the top corners of each card (drawn for the left corner, mirrored for the right)
+  const G = '#c49a52', GD = '#9c7434';
+  const string = (x, y2) => `<line x1="${x}" y1="0" x2="${x}" y2="${y2}" stroke="${G}" stroke-width=".8"/>`;
+  const DECOR = {
+    tassels: () => [[10, 92], [24, 70], [38, 104], [52, 60]].map(([x, h]) => string(x, h) +
+      [0.3, 0.55, 0.8].map(k => `<rect x="${x - 3}" y="${h * k - 6}" width="6" height="12" rx="3" fill="#e58fa5" stroke="#c96a82" stroke-width=".6"/><circle cx="${x}" cy="${h * k + 9}" r="1.3" fill="${G}"/>`).join('') +
+      `<path d="M${x} ${h} q-3.5 6 0 10 q3.5 -4 0 -10z" fill="#e58fa5"/>`).join(''),
+    stars: () => [[12, 70, 7], [30, 96, 9], [48, 58, 6], [62, 84, 5]].map(([x, h, r]) => string(x, h - r) +
+      `<path d="${star(x, h, r)}" fill="#f3dc9a" stroke="${GD}" stroke-width=".7"/><circle cx="${x + r + 3}" cy="${h - r - 6}" r=".9" fill="${G}"/>`).join(''),
+    bells: () => [[18, 74], [44, 98]].map(([x, h]) => string(x, h - 14) +
+      Array.from({ length: Math.floor((h - 14) / 7) }, (_, i) => `<ellipse cx="${x}" cy="${i * 7 + 3}" rx="1.6" ry="3" fill="none" stroke="${GD}" stroke-width=".8"/>`).join('') +
+      `<path d="M${x - 3} ${h - 15} h6 l1 3 c4 1 5 7 6 14 l2 2 h-22 l2 -2 c1 -7 2 -13 6 -14z" fill="#d9ad5b" stroke="${GD}" stroke-width=".8"/><circle cx="${x}" cy="${h + 6}" r="2.2" fill="${GD}"/>`).join(''),
+    marigold: () => [[8, 90], [21, 66], [34, 98], [47, 54]].map(([x, h]) => string(x, h) +
+      Array.from({ length: Math.floor(h / 9) }, (_, i) => `<circle cx="${x}" cy="${i * 9 + 6}" r="3.6" fill="${i % 2 ? '#f6b23c' : '#ee8a2a'}"/><circle cx="${x}" cy="${i * 9 + 6}" r="1.4" fill="${i % 2 ? '#e0962a' : '#d96f1c'}"/>`).join('') +
+      `<path d="M${x} ${h + 2} q-5 7 0 13 q5 -6 0 -13z" fill="#7da35a"/>`).join(''),
+    chandelier: () => `${string(36, 22)}<circle cx="36" cy="24" r="2" fill="${G}"/>
+      <path d="M8 52 q28 22 56 0" fill="none" stroke="${G}" stroke-width="1.4"/><path d="M18 48 q18 12 36 0" fill="none" stroke="${G}" stroke-width="1.1"/>
+      <path d="M36 26 v38" stroke="${G}" stroke-width="1.4"/><ellipse cx="36" cy="66" rx="6" ry="3.5" fill="#e8cf95" stroke="${GD}" stroke-width=".7"/>
+      ${[8, 18, 36, 54, 64].map(x => `<rect x="${x - 2}" y="${x === 36 ? 34 : 38}" width="4" height="10" fill="#fffaf0" stroke="${GD}" stroke-width=".6"/><path d="M${x} ${x === 36 ? 28 : 32} q-2 3 0 6 q2 -3 0 -6z" fill="#f2b84b"/>`).join('')}
+      ${[12, 22, 30, 42, 50, 60].map((x, i) => `<line x1="${x}" y1="${58 + (i % 2) * 4}" x2="${x}" y2="${70 + (i % 3) * 7}" stroke="#d8c7a0" stroke-width=".5"/><path d="M${x} ${70 + (i % 3) * 7} l-1.8 3 l1.8 3.5 l1.8 -3.5z" fill="#eef1f3" stroke="#b9a274" stroke-width=".4"/>`).join('')}
+      <path d="M36 70 l-3 6 l3 7 l3 -7z" fill="#eef1f3" stroke="#b9a274" stroke-width=".5"/>`,
+  };
+  function star(cx, cy, r) {
+    return Array.from({ length: 10 }, (_, i) => { const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? r * .45 : r;
+      return (i ? 'L' : 'M') + (cx + rr * Math.cos(a)).toFixed(1) + ' ' + (cy + rr * Math.sin(a)).toFixed(1); }).join(' ') + 'z';
+  }
+  const decor = k => `<svg viewBox="0 0 74 112" aria-hidden="true">${DECOR[k]()}</svg>`;
+  // gold hanger: the hook loops over the rail, the bar rests on the card's top edge
+  const HANGER = `<svg class="hanger" viewBox="0 0 210 68" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3dfa6"/><stop offset=".55" stop-color="#c49a52"/><stop offset="1" stop-color="#8f6a2e"/></linearGradient></defs>
+    <path d="M105 30 V22 c0 -5 9 -6 9 -13 a9 9 0 0 0 -18 0" fill="none" stroke="url(#hg)" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="105" cy="31" r="3.2" fill="url(#hg)"/>
+    <path d="M105 32 L16 60 q-9 4 -2 7 H196 q7 -3 -2 -7 Z" fill="none" stroke="url(#hg)" stroke-width="3.2" stroke-linejoin="round"/></svg>`;
+  const mini = `<svg viewBox="0 0 30 15" aria-hidden="true"><path d="M15 6 V4.5 c0 -1.2 2 -1.4 2 -2.8 a2 2 0 0 0 -4 0 M15 6 L2.5 13 h25 Z"
+    fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  $('wtabs').innerHTML = CONFIG.functions.map((f, i) =>
+    `<button type="button" role="tab" data-i="${i}">${mini}${esc(f.name)}</button>`).join('');
+  // ---- hanging wooden signboard with blossoms on its rod (holds the function name)
+  const flower = (x, y, r, c) => [0, 1, 2, 3, 4].map(k => { const a = k * 1.2566 - 1.5708;
+      return `<circle cx="${(x + r * .62 * Math.cos(a)).toFixed(1)}" cy="${(y + r * .62 * Math.sin(a)).toFixed(1)}" r="${(r * .5).toFixed(1)}" fill="${c}"/>`; }).join('') +
+    `<circle cx="${x}" cy="${y}" r="${(r * .32).toFixed(1)}" fill="#f2c94c"/>`;
+  const leaf = (x, y, a) => `<ellipse cx="${x}" cy="${y}" rx="6" ry="2.6" fill="#86a66a" transform="rotate(${a} ${x} ${y})"/>`;
+  const PET = ['#f1a7b9', '#ffffff', '#c9b3e0', '#e58fa5', '#fbe3e8'];
+  const blooms = (x0, dir) => Array.from({ length: 9 }, (_, i) => { const x = x0 + dir * i * 7.5, y = 12 + (i % 3 - 1) * 4;
+    return leaf(x + dir * 3, y + 6, dir * (25 + i * 9)) + flower(x, y, 5.5 - i * .3, PET[i % 5]); }).join('');
+  const sign = f => {
+    const nm = f.name.toUpperCase(); let lines = [nm];
+    if (nm.length > 14) { const mid = nm.length / 2; let best = -1;
+      [...nm].forEach((c, k) => { if (c === ' ' && (best < 0 || Math.abs(k - mid) < Math.abs(best - mid))) best = k; });
+      if (best > 0) lines = [nm.slice(0, best), nm.slice(best + 1)]; }
+    const mx = Math.max(...lines.map(l => l.length)), one = lines.length === 1;
+    const fs = Math.max(10, Math.min(one ? (mx > 8 ? 23 : 28) : 20, 172 / (mx * .66 + .25 * (one ? 2 : 0.6)))), ls = fs > 20 ? 2 : 1;
+    const txt = lines.map((l, k) => `<text x="150" y="${one ? (mx > 8 ? 75 : 78) : 62 + k * (fs + 8)}" text-anchor="middle" font-family="Italiana, serif" font-size="${fs.toFixed(1)}" letter-spacing="${one && mx <= 8 ? 4 : ls}" fill="${f.accent}">${esc(l)}</text>`).join('');
+    return `<svg class="sign" viewBox="0 0 300 112" role="img" aria-label="${esc(f.name)}">
+      <defs><linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e4"/><stop offset="1" stop-color="#ead8b8"/></linearGradient></defs>
+      <rect x="18" y="10" width="264" height="5" rx="2.5" fill="url(#hg)"/><circle cx="18" cy="12.5" r="5" fill="url(#hg)"/><circle cx="282" cy="12.5" r="5" fill="url(#hg)"/>
+      <path d="M86 15 L82 34 M214 15 L218 34" stroke="#9c7434" stroke-width="1.3" stroke-dasharray="2.4 1.6"/>
+      <rect x="54" y="32" width="192" height="72" rx="3" fill="url(#wood)" stroke="#b99a6b" stroke-width="2"/>
+      <rect x="61" y="39" width="178" height="58" fill="none" stroke="#cdb48a" stroke-width="1"/>
+      ${[50, 61, 76, 88].map(y => `<path d="M64 ${y} q60 -2 120 1 t52 -1" fill="none" stroke="#e1cba6" stroke-width=".6"/>`).join('')}
+      ${txt}
+      ${blooms(22, 1)}${blooms(278, -1)}</svg>`; };
+  // ---- gold garment rack, outfits in the function's palette (her, him, her, him)
+  const trim = '#d8b46a';
+  const G4 = {
+    lehenga: c => `<path d="M-13 0 Q0 6 13 0 L12 17 H-12 Z" fill="${c}"/><path d="M-11 19 H11 L30 100 Q0 108 -30 100 Z" fill="${c}"/>
+      <path d="M-30 100 Q0 108 30 100" fill="none" stroke="${trim}" stroke-width="3.5"/><path d="M-11 18.5 H11" stroke="${trim}" stroke-width="2.4"/>
+      <path d="M-20 60 Q0 66 20 60 M-25 80 Q0 87 25 80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="1.5 3"/>
+      <path d="M11 0 C28 26 26 64 32 94 L25 96 C20 64 16 28 5 3 Z" fill="${c}" opacity=".55"/>`,
+    gown: c => `<path d="M-11 0 H11 L9 24 L24 102 Q0 109 -24 102 L-9 24 Z" fill="${c}"/>
+      <path d="M-9 24 Q0 28 9 24" fill="none" stroke="${trim}" stroke-width="2"/><path d="M-24 102 Q0 109 24 102" fill="none" stroke="${trim}" stroke-width="2.5"/>
+      <path d="M-6 40 L-14 98 M0 32 V104 M6 40 L14 98" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>`,
+    kurta: c => `<path d="M-19 0 L-27 58 L-21 59 L-16 14 Z M19 0 L27 58 L21 59 L16 14 Z" fill="${c}" opacity=".9"/>
+      <path d="M-19 0 L-7 -2 Q0 4 7 -2 L19 0 L17 76 H-17 Z" fill="${c}"/>
+      <path d="M0 2 V32" stroke="${trim}" stroke-width="1.6"/><path d="M-17 76 H17" stroke="${trim}" stroke-width="2"/>
+      <path d="M-11 76 V108 H-3 L0 82 L3 108 H11 V76 Z" fill="#f3ead8"/>`,
+    jacket: c => `<path d="M-19 0 L-27 58 L-21 59 L-16 14 Z M19 0 L27 58 L21 59 L16 14 Z" fill="#f3ead8"/>
+      <path d="M-19 0 L-7 -2 Q0 4 7 -2 L19 0 L17 80 H-17 Z" fill="#f3ead8"/>
+      <path d="M-16 -1 L-4 -1 L0 14 L4 -1 L16 -1 L17 52 H-17 Z" fill="${c}"/>
+      ${[20, 30, 40].map(y => `<circle cx="0" cy="${y}" r="1.4" fill="${trim}"/>`).join('')}
+      <path d="M-11 80 V108 H-3 L0 86 L3 108 H11 V80 Z" fill="#e9dcc4"/>`,
+  };
+  const rack = f => { const order = ['lehenga', 'kurta', 'gown', 'jacket'];
+    return `<svg class="rack" viewBox="0 0 300 200" role="img" aria-label="${esc(f.name)} outfit colours">
+      <path d="M24 186 V44 Q24 22 46 22 H254 Q276 22 276 44 V186" fill="none" stroke="url(#hg)" stroke-width="4"/>
+      <circle cx="150" cy="17" r="5" fill="url(#hg)"/><path d="M150 22 v-2" stroke="url(#hg)" stroke-width="3"/>
+      <path d="M24 40 H276" stroke="url(#hg)" stroke-width="3"/>
+      ${order.map((k, i) => { const x = 66 + i * 56; let c = f.sw[i % f.sw.length];
+        if (k === 'jacket' && c === '#f3ead8') c = f.sw[2]; // an ivory jacket vanishes on the ivory kurta
+        return `<path d="M${x} 50 V46 c0 -2.5 4 -2.8 4 -5.4 a4 4 0 0 0 -8 0" fill="none" stroke="#9c7434" stroke-width="1.4"/>
+          <path d="M${x} 50 L${x - 17} 58 H${x + 17} Z" fill="none" stroke="#9c7434" stroke-width="1.6" stroke-linejoin="round"/>
+          <g transform="translate(${x} 59)">${G4[k](c)}</g>`; }).join('')}
+      ${f.name === 'Sangeet' ? Array.from({ length: 46 }, (_, i) => { const x = 40 + (i * 53) % 224, y = 64 + (i * 37) % 104, r = .7 + (i % 3) * .45;
+        return `<circle cx="${x}" cy="${y}" r="${r}" fill="${i % 4 ? '#fff' : '#f6dc8c'}" opacity=".85"/>`; }).join('') +
+        [[52, 70], [150, 96], [236, 78], [104, 140], [198, 150]].map(([x, y]) => `<path d="M${x} ${y - 5} L${x + 1.2} ${y - 1.2} L${x + 5} ${y} L${x + 1.2} ${y + 1.2} L${x} ${y + 5} L${x - 1.2} ${y + 1.2} L${x - 5} ${y} L${x - 1.2} ${y - 1.2} Z" fill="#fff8dc"/>`).join('') : ''}
+      <rect x="14" y="184" width="272" height="8" rx="4" fill="url(#hg)"/>
+      <circle cx="34" cy="195" r="5" fill="#5b4630"/><circle cx="266" cy="195" r="5" fill="#5b4630"/></svg>`; };
+  const pin = `<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M6 15 C2 10 1 8 1 6 a5 5 0 0 1 10 0 c0 2 -1 4 -5 9z" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="#fffbf6"/></svg>`;
+  $('fns').innerHTML = CONFIG.functions.map(f => `
+    <div class="hang">${HANGER}
+    <article class="dc" style="--accent:${f.accent}">
+      ${sign(f)}
+      <p class="hi">${esc(f.hindi)}</p>
+      <p class="dc-day">${esc(f.day.toUpperCase())}</p>
+      <p class="dc-venue">${pin}${f.hall ? esc(f.hall) : 'Venue to be shared'}</p>
+      ${f.code ? `<p class="dc-lbl">Dress code</p><p class="dc-one">${esc(f.code)}</p>` : `
+      <p class="dc-sub">${esc(f.sub)}</p>
+      <p class="dc-desc">${esc(f.desc)}</p>
+      <p class="dc-lbl">Dress code</p>
+      <div class="dc-code"><p><b>HER</b>${esc(f.her)}</p><p><b>HIM</b>${esc(f.him)}</p></div>`}
+      ${f.look ? `<img class="dc-look" src="${esc(f.look.src)}" width="${+f.look.w}" height="${+f.look.h}" alt="${esc(f.name)} outfit ideas" loading="lazy">` : rack(f)}
+      <div class="dc-sw" aria-label="Colour palette">${f.sw.map(c => `<i style="--s:${c}"></i>`).join('')}</div>
+      <p class="dc-tag">${esc(f.tag)}</p>
+      ${f.ps ? `<p class="dc-ps">${esc(f.ps)}</p>` : ''}
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="tm">${esc(f.time.toUpperCase())} · TIME TO BE SHARED</p>
+    </article></div>`).join('');
+  // the outfit pictures sit in a sideways slider, where lazy loading can wait until each slide is swiped in;
+  // fetch all five once the wardrobe is near the screen so no slide shows up empty
+  const looks = [...document.querySelectorAll('.dc-look')];
+  if (looks.length) new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { looks.forEach(i => { i.loading = 'eager'; }); o.disconnect(); } },
+    { rootMargin: '800px 0px' }).observe($('fns'));
+  // slides: swipe, arrows or the hanger tabs; cards stay at full colour, the centred one grows while swiping and swings once it rests
+  (function () {
+    const track = $('fns'), slides = [...track.children], tabs = [...$('wtabs').children];
+    let cur = -1;
+    const go = i => slides[i].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest', inline: 'center' });
+    function set(i) {
+      if (i === cur) return;
+      cur = i;
+      slides.forEach((s, k) => s.classList.toggle('on', k === i));
+      tabs.forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); });
+      $('wcount').textContent = `${i + 1} / ${slides.length}`;
+      $('wprev').disabled = $('wsprev').disabled = i === 0; $('wnext').disabled = $('wsnext').disabled = i === slides.length - 1;
+      if (i > 0) $('wsnext').classList.remove('nudge');   // stop nudging once the guest has moved on
+    }
+    const nearest = () => { const mid = track.scrollLeft + track.clientWidth / 2;
+      return slides.reduce((b, s, k) => Math.abs(s.offsetLeft + s.offsetWidth / 2 - mid) < Math.abs(slides[b].offsetLeft + slides[b].offsetWidth / 2 - mid) ? k : b, 0); };
+    // the card being swiped in starts swinging as soon as it begins to enter, plays once, then rests
+    const at = k => slides[k].offsetLeft - (track.clientWidth - slides[k].offsetWidth) / 2;
+    let base = null, swung = new Set(), t;   // base = card the swipe started from
+    const swing = (k, d) => { if (!slides[k] || k === base || swung.has(k)) return; swung.add(k); const s = slides[k];
+      s.style.setProperty('--d', d); s.classList.remove('swing'); void s.offsetWidth; s.classList.add('swing'); };
+    slides.forEach(s => s.addEventListener('animationend', () => s.classList.remove('swing')));
+    track.addEventListener('scroll', () => {
+      if (base === null) base = cur;
+      const d = Math.sign(track.scrollLeft - at(base));
+      if (Math.abs(track.scrollLeft - at(base)) > 8) {
+        swing(base + d, d);                      // next card starts swinging as it slides in
+        const n = nearest(); if (n !== base) swing(n, d);   // fast swipes past several cards
+      }
+      set(nearest());
+      clearTimeout(t); t = setTimeout(() => { base = null; swung.clear(); }, 150);
+    }, { passive: true });
+    tabs.forEach((b, k) => b.addEventListener('click', () => go(k)));
+    $('wprev').addEventListener('click', () => cur > 0 && go(cur - 1));
+    $('wnext').addEventListener('click', () => cur < slides.length - 1 && go(cur + 1));
+    $('wsprev').addEventListener('click', () => cur > 0 && go(cur - 1));
+    $('wsnext').addEventListener('click', () => cur < slides.length - 1 && go(cur + 1));
+    window.Wardrobe = { go: k => { track.scrollLeft = slides[k].offsetLeft - (track.clientWidth - slides[k].offsetWidth) / 2; set(k); } };
+    set(0);
+  })();
+  const v = CONFIG.venue;
+  $('addr').textContent = v.address;
+  $('dir').href = v.map;
+  $('reach').insertAdjacentHTML('beforeend', CONFIG.reach.map(r => `<div class="rc"><div class="ico">${r.ico}</div><div><b>${esc(r.title)}</b><span>${esc(r.text)}</span></div></div>`).join(''));
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//mukul-shruti//wedding//EN', 'BEGIN:VEVENT', 'UID:mukul-shruti-20270208@wedding',
+    'DTSTAMP:20261208T000000Z', 'DTSTART;VALUE=DATE:20270208', 'DTEND;VALUE=DATE:20270213', "SUMMARY:Mukul & Shruti's wedding",
+    'LOCATION:' + v.name + '\\, ' + v.address.replace(/,/g, '\\,'), 'DESCRIPTION:' + v.map, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const a = $('cal');
+  a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+  a.download = 'mukul-shruti-wedding.ics';
+})();
+
+// ---- RSVP: posted to the Google Sheet (CONFIG.rsvpEndpoint)
+(function () {
+  const g = $('guests');
+  // one required name box per extra guest; typed names are kept when the count changes
+  const box = $('gNames');
+  function syncNames() {
+    const n = Math.min(20, Math.max(1, Math.round(+g.value) || 1)) - 1;
+    while (box.children.length < n) {
+      const i = document.createElement('input');
+      i.type = 'text'; i.maxLength = 60; i.autocomplete = 'off'; i.placeholder = `Guest ${box.children.length + 2} name *`;
+      i.setAttribute('aria-label', `Guest ${box.children.length + 2} name`);
+      i.addEventListener('input', () => { i.classList.remove('missing'); if (!box.querySelector('.missing')) $('gErr').textContent = ''; });
+      box.appendChild(i);
+    }
+    while (box.children.length > n) box.lastElementChild.remove();
+    $('gNamesFld').hidden = n === 0;
+  }
+  document.querySelectorAll('.stepper button').forEach(b => b.addEventListener('click', () => {
+    g.value = Math.min(20, Math.max(1, (+g.value || 1) + +b.dataset.d)); syncNames();
+  }));
+  g.addEventListener('input', syncNames);
+  g.addEventListener('change', () => { g.value = Math.min(20, Math.max(1, Math.round(+g.value) || 1)); syncNames(); });
+  // Same fields as the SHAADIFLIX RSVP (lib/rsvp.js), so rows land in the same "RSVPs" tab.
+  // Groom-side rows carry source="mukul wedding invite".
+  function toSheet(form, d) {
+    const t = (k, n) => String(d.get(k) || '').trim().slice(0, n);
+    const yes = d.get('attending') === 'Joyfully accepts';
+    return new URLSearchParams({
+      name: t('name', 80), phone: t('phone', 20), attending: yes ? 'Yes' : 'No',
+      guests: yes ? String(Math.min(20, Math.max(1, +d.get('guests') || 1))) : '0',
+      guestNames: yes ? t('guest_names', 1200) : '',
+      days: yes ? d.getAll('days').join(', ') : '',
+      message: t('note', 500), source: 'mukul wedding invite' });
+  }
+  function wire(form, errEl, check, after) {
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const problem = check(form);
+      errEl.textContent = problem || '';
+      if (problem) return;
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      const data = new FormData(form);
+      if (data.get('bot-field')) return;
+      if (data.get('attending') === 'Regretfully declines') { data.set('guests', '0'); data.delete('days'); }
+      try {
+        const body = toSheet(form, data);
+        if (CONFIG.rsvpEndpoint) {
+          // Apps Script sends no CORS headers, so the reply cannot be read (same as SHAADIFLIX).
+          await fetch(CONFIG.rsvpEndpoint, { method: 'POST', mode: 'no-cors', body });
+        } else console.info('RSVP (test mode, no endpoint set):', Object.fromEntries(body));
+        after(form, data);
+        form.querySelector('.done').hidden = false;
+        form.classList.add('sent');
+      } catch (_) {
+        errEl.textContent = 'Could not send. Please check your internet and try again.';
+      } finally { btn.disabled = false; }
+    });
+  }
+  wire($('rsvpForm'), $('rsvpErr'), f => {
+    if (!f.querySelector('[name="name"]').value.trim()) return 'Please tell us your name.';
+    const ph = f.querySelector('[name="phone"]').value.trim();
+    if (!ph) return 'Please add your phone number.';
+    if (!/^[+\d][\d\s\-()]{6,19}$/.test(ph)) return 'Please enter a valid phone number.';
+    if (!f.querySelector('[name="attending"]:checked')) return 'Please choose accept or decline.';
+    const yes = f.querySelector('[value="Joyfully accepts"]:checked');
+    const names = [...box.querySelectorAll('input')];
+    names.forEach(i => i.classList.toggle('missing', !!yes && !i.value.trim()));
+    $('guestNames').value = yes ? names.map(i => i.value.trim()).join(', ') : '';
+    $('gErr').textContent = '';
+    if (yes && names.some(i => !i.value.trim())) { const m = box.querySelector('.missing'); $('gErr').textContent = 'Please add the name of every guest.'; m.scrollIntoView({ block: 'center', behavior: 'smooth' }); m.focus({ preventScroll: true }); return 'Please add the name of every guest.'; }
+    if (yes && !f.querySelector('[name="days"]:checked')) return 'Please pick at least one day.';
+  }, (f, d) => {
+    $('rsvpName').textContent = d.get('name').trim().split(/\s+/)[0];
+    $('rsvpMsg').textContent = d.get('attending') === 'Joyfully accepts'
+      ? 'We can’t wait to celebrate with you. 🎉' : 'We’ll miss you, and we’re grateful for your blessings. 🙏';
+  });
+})();
+
+// ---- footer stars + #MuSkurahat
+(function () {
+  const f = $('foot');
+  for (let i = 0; i < 34; i++) {
+    const s = document.createElement('i'); s.className = 'star';
+    s.style.left = Math.random() * 100 + '%'; s.style.top = Math.random() * 100 + '%'; s.style.animationDelay = (Math.random() * 3).toFixed(2) + 's';
+    f.prepend(s);
+  }
+  const t = $('tag'), why = $('why');
+  const go = () => { why.classList.add('show'); burst(t); };
+  t.addEventListener('click', go);
+  t.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+})();
+
+// ---- optional music
+const musicBtn = $('music');
+const Music = (() => {
+  if (!CONFIG.music) return { start() {} };
+  const vol = CONFIG.musicVolume ?? .3;
+  const a = new Audio(CONFIG.music); a.loop = true; a.preload = 'auto'; a.volume = vol; let on = false;
+  // iPhones ignore audio.volume, so lower it through a Web Audio gain node where available.
+  let ctx = null;
+  const useGain = () => {
+    if (ctx || !(window.AudioContext || window.webkitAudioContext)) return;
+    try {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const g = ctx.createGain(); g.gain.value = vol;
+      ctx.createMediaElementSource(a).connect(g).connect(ctx.destination);
+      a.volume = 1;
+    } catch (_) { ctx = null; a.volume = vol; }
+  };
+  const ui = () => { musicBtn.classList.add('show'); musicBtn.classList.toggle('off', !on); musicBtn.setAttribute('aria-label', on ? 'Turn music off' : 'Turn music on'); };
+  const start = () => { useGain(); if (ctx && ctx.state === 'suspended') ctx.resume(); return a.play().then(() => { on = true; ui(); }).catch(() => { on = false; ui(); }); };
+  musicBtn.onclick = () => { if (on) { a.pause(); on = false; ui(); } else start(); };
+  return { start };
+})();
+</script>
+</body>
+</html>
